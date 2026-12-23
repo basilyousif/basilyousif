@@ -2,4 +2,6 @@
 
 I’m a computer science student at UT Arlington interested in distributed systems, databases, and cloud infrastructure. At Snap, I worked on the data pipelines behind Snapchat’s Lens recommendations.
 
+Feel free to check out my pinned projects below.
+
 [Portfolio](https://basilyousif.github.io/) · [LinkedIn](https://www.linkedin.com/in/basilyousif/)
