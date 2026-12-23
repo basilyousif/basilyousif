@@ -1,6 +1,6 @@
 ## Hey, I’m Basil 👋
 
-I’m a computer science student at UT Arlington interested in distributed systems, databases, and cloud infrastructure. At Snap, I worked on the data pipelines behind Snapchat’s Lens recommendations.
+I’m a computer science student at UT Arlington, graduating in May 2027. I’m interested in distributed systems, databases, and cloud infrastructure. At Snap, I worked on the data pipelines behind Snapchat’s Lens recommendations.
 
 Feel free to check out my pinned projects below.
 
